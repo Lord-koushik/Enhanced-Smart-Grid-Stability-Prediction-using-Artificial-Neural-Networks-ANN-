@@ -1,0 +1,2 @@
+# Enhanced-Smart-Grid-Stability-Prediction-using-Artificial-Neural-Networks-ANN-
+ANN for smart-grid stability classification on the UCI DSGC dataset, using physics-aware augmentation (6× consumer-node permutations) and symmetry test-time augmentation. This reached 98.6% accuracy (99.0% best) and cut the error rate by ~70% versus a baseline ANN. • Improved robustness through leakage-safe preprocessing, a class-balancing study 
