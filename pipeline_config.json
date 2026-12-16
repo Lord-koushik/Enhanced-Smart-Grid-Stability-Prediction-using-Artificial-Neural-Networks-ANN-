@@ -1,0 +1,36 @@
+{
+  "name": "final",
+  "features": [
+    "tau1",
+    "tau2",
+    "tau3",
+    "tau4",
+    "p2",
+    "p3",
+    "p4",
+    "g1",
+    "g2",
+    "g3",
+    "g4"
+  ],
+  "scale": true,
+  "augment": true,
+  "balance": "class_weight",
+  "tta": true,
+  "threshold": 0.5,
+  "hparams": {
+    "hidden": [
+      256,
+      128,
+      64
+    ],
+    "activation": "swish",
+    "dropout": 0.0,
+    "l2": 0.0001,
+    "batchnorm": false,
+    "lr": 0.0003,
+    "batch_size": 512,
+    "epochs": 300,
+    "patience": 25
+  }
+}
